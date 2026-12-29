@@ -28,5 +28,5 @@
 - **Hooks `PreToolUse`/`PostToolUse` e agentes especializados:** projeto pequeno/intermediário sem risco operacional crítico; manter apenas instruções, regras escopadas e 1 skill evita engessamento.
 
 ## Pendências / Decisões em Aberto
-- Os arquivos-guia locais (`PADRAO_PROJETO_IA.md`, `PADRAO_DOCUMENTACAO.md`, `PROMPT_POSTAGEM_COMUNIDADE.md`) foram mantidos no disco e adicionados ao `.gitignore` para não sujar o repositório. Confirme se deseja removê-los ou mantê-los localmente.
-- A captura automática de screenshot (`documentation/images/scene.png`) depende de ambiente gráfico/driver OpenGL 3.3 ou Mesa em software (`xvfb-run`).
+- Os arquivos-guia locais (`PADRAO_PROJETO_IA.md`, `PADRAO_DOCUMENTACAO.md`, `PROMPT_POSTAGEM_COMUNIDADE.md`) e o arquivo local `password` estão no `.gitignore` e não são versionados.
+- A captura visual foi concluída com sucesso (`documentation/images/demo.gif` e `documentation/images/screenshot.png`) via `Xvfb` + Mesa OpenGL 3.3 Core + `ffmpeg`.

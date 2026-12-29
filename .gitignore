@@ -27,6 +27,7 @@ desktop.ini
 # Environment / local secrets
 .env
 *.local.*
+password
 
 # Local pending docs & temporary guides (not committed)
 documentation/PENDENCIAS_DOCUMENTACAO.md

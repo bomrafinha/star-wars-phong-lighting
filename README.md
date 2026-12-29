@@ -36,6 +36,17 @@
   <img src="https://img.shields.io/badge/Windows-0078D6?style=plastic&logo=windows&logoColor=white" alt="Windows" />
 </p>
 
+<p align="center">
+  <img src="documentation/images/demo.gif" alt="Star Wars Phong Lighting Demo" width="800" />
+</p>
+
+<details>
+<summary>📸 Static Screenshot</summary>
+<p align="center">
+  <img src="documentation/images/screenshot.png" alt="Star Wars Phong Lighting Screenshot" width="800" />
+</p>
+</details>
+
 ---
 
 ## ✨ About the Project
