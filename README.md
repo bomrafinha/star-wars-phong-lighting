@@ -11,6 +11,9 @@
 </p>
 
 <p align="center">
+  <a href="https://github.com/bomrafinha/star-wars-phong-lighting/releases">
+    <img src="https://img.shields.io/github/v/release/bomrafinha/star-wars-phong-lighting?style=plastic&color=brightgreen" alt="Release" />
+  </a>
   <a href="https://github.com/bomrafinha/star-wars-phong-lighting/actions/workflows/build.yml">
     <img src="https://img.shields.io/github/actions/workflow/status/bomrafinha/star-wars-phong-lighting/build.yml?style=plastic&logo=githubactions&logoColor=white&label=CI" alt="CI" />
   </a>
