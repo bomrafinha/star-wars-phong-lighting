@@ -1,0 +1,13 @@
+{
+    "files.encoding": "utf8",
+    "files.eol": "\n",
+    "files.associations": {
+        "*.vert": "glsl",
+        "*.frag": "glsl",
+        "*.glsl": "glsl"
+    },
+    "C_Cpp.default.cppStandard": "c++14",
+    "C_Cpp.default.includePath": [
+        "${workspaceFolder}/include"
+    ]
+}

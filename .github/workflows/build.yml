@@ -1,0 +1,61 @@
+name: Build
+
+on:
+  push:
+    branches: [master, main]
+  pull_request:
+    branches: [master, main]
+
+jobs:
+  build-linux:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install OpenGL dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y g++ make libgl1-mesa-dev libglu1-mesa-dev libglew-dev libglfw3-dev libglm-dev
+
+      - name: Build (Release)
+        run: make
+
+      - name: Upload Linux binary
+        uses: actions/upload-artifact@v4
+        with:
+          name: star-wars-phong-lighting-linux
+          path: |
+            build/star-wars-phong-lighting
+            shaders/
+            assets/
+
+  build-windows:
+    runs-on: windows-latest
+    defaults:
+      run:
+        shell: msys2 {0}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: msys2/setup-msys2@v2
+        with:
+          msystem: MINGW64
+          update: true
+          install: >-
+            mingw-w64-x86_64-gcc
+            mingw-w64-x86_64-make
+            mingw-w64-x86_64-glew
+            mingw-w64-x86_64-glfw
+            mingw-w64-x86_64-glm
+
+      - name: Build (Release)
+        run: mingw32-make
+
+      - name: Upload Windows binary
+        uses: actions/upload-artifact@v4
+        with:
+          name: star-wars-phong-lighting-windows
+          path: |
+            build/star-wars-phong-lighting.exe
+            shaders/
+            assets/

@@ -1,0 +1,35 @@
+# Build artifacts
+build/
+bin/
+obj/
+*.o
+*.obj
+*.exe
+*.out
+*.pdb
+*.ilk
+star-wars-phong-lighting
+
+# Legacy IDE artifacts
+*.depend
+*.layout
+*.user
+
+# Local editor/extension caches
+.vscode/.ropeproject
+.github/modernize/.runtime/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Environment / local secrets
+.env
+*.local.*
+
+# Local pending docs & temporary guides (not committed)
+documentation/PENDENCIAS_DOCUMENTACAO.md
+PADRAO_PROJETO_IA.md
+PADRAO_DOCUMENTACAO.md
+PROMPT_POSTAGEM_COMUNIDADE.md
