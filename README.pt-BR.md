@@ -94,10 +94,10 @@ make
 make run
 ```
 
-### Windows (MSYS2 MinGW64)
+### Windows (MSYS2 UCRT64)
 
 ```bash
-pacman -S mingw-w64-x86_64-gcc mingw-w64-x86_64-make mingw-w64-x86_64-glew mingw-w64-x86_64-glfw mingw-w64-x86_64-glm
+pacman -S mingw-w64-ucrt-x86_64-gcc mingw-w64-ucrt-x86_64-make mingw-w64-ucrt-x86_64-glew mingw-w64-ucrt-x86_64-glfw mingw-w64-ucrt-x86_64-glm
 
 git clone https://github.com/bomrafinha/star-wars-phong-lighting.git
 cd star-wars-phong-lighting
@@ -146,8 +146,7 @@ star-wars-phong-lighting/
 ├── CMakeLists.txt              # Build multiplataforma via CMake
 ├── Makefile                    # Makefile para Linux e MinGW-w64
 ├── AGENTS.md                   # Instruções universais para agentes de IA
-├── GEMINI.md                   # Arquivo ponte apontando para AGENTS.md
-└── star-wars-phong-lighting.code-workspace
+└── GEMINI.md                   # Arquivo ponte apontando para AGENTS.md
 ```
 
 ## 📚 Documentação
@@ -155,8 +154,8 @@ star-wars-phong-lighting/
 - [Arquitetura e Fluxo (PT-BR)](documentation/pt-BR/architecture.md)
 - [Guia de Iluminação Phong (PT-BR)](documentation/pt-BR/lighting-guide.md)
 - [Architecture Overview (EN)](documentation/en/architecture.md)
+- [Arquitectura del Proyecto (ES)](documentation/es/architecture.md)
 - [Especificação Original (PDF)](documentation/specifications/project-specification.pdf)
-- [Relatório de Arquivos de Apoio de IA](documentation/ARQUIVOS_DE_APOIO_IA.md)
 
 ## 👨‍💻 Autor
 

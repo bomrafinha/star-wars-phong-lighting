@@ -39,17 +39,25 @@ jobs:
 
       - uses: msys2/setup-msys2@v2
         with:
-          msystem: MINGW64
+          msystem: UCRT64
           update: true
           install: >-
-            mingw-w64-x86_64-gcc
-            mingw-w64-x86_64-make
-            mingw-w64-x86_64-glew
-            mingw-w64-x86_64-glfw
-            mingw-w64-x86_64-glm
+            mingw-w64-ucrt-x86_64-gcc
+            mingw-w64-ucrt-x86_64-make
+            mingw-w64-ucrt-x86_64-glew
+            mingw-w64-ucrt-x86_64-glfw
+            mingw-w64-ucrt-x86_64-glm
 
       - name: Build (Release)
         run: mingw32-make
+
+      - name: Bundle runtime DLLs
+        run: |
+          cp /ucrt64/bin/glew32.dll build/ || true
+          cp /ucrt64/bin/glfw3.dll build/ || true
+          cp /ucrt64/bin/libgcc_s_seh-1.dll build/ || true
+          cp /ucrt64/bin/libstdc++-6.dll build/ || true
+          cp /ucrt64/bin/libwinpthread-1.dll build/ || true
 
       - name: Upload Windows binary
         uses: actions/upload-artifact@v4
@@ -57,5 +65,6 @@ jobs:
           name: star-wars-phong-lighting-windows
           path: |
             build/star-wars-phong-lighting.exe
+            build/*.dll
             shaders/
             assets/
